@@ -112,7 +112,7 @@
     "uuid": "^11.1.0",
     "vaul": "^1.1.2",
     "workbox-precaching": "^7.3.0",
-    "zod": "^3.24.4"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@storybook/addon-a11y": "^8.6.12",
